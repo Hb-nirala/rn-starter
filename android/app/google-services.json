@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "301269318214",
+    "project_id": "ecom-316fe",
+    "storage_bucket": "ecom-316fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301269318214:android:a30dacae84e4212c6d6847",
+        "android_client_info": {
+          "package_name": "com.ecom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV__4dzhOgSu1KAbBd0GJWp0WYPG2CUf4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
